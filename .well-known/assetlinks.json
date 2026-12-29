@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.blacktwogames.vrfitnessx3000",
+      "sha256_cert_fingerprints": ["81:92:34:50:5D:67:54:BA:4A:A9:61:AA:52:5E:E1:79:CF:72:6F:11:D8:DC:54:2E:2D:5A:7A:D0:63:90:FB:70"]
+    }
+  }
+]
