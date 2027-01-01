@@ -1,0 +1,23 @@
+{
+  "id": "/vr-fitness-x3000/meta/",
+  "name": "VR Fitness X3000",
+  "short_name": "VR Fitness X3000",
+  "description": "Punch, dodge and block to the beat. A free neon boxing workout.",
+  "start_url": "/vr-fitness-x3000/meta/?app",
+  "scope": "/vr-fitness-x3000/meta/",
+  "display": "standalone",
+  "background_color": "#05030d",
+  "theme_color": "#05030d",
+  "icons": [
+    {
+      "src": "../icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "../icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

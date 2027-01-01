@@ -1,0 +1,6 @@
+- Sounds: Kenney Impact Sounds and Interface Sounds, CC0. The hit is mixed from Punch by qubodup (opengameart.org/content/punch, CC0), Kenney glass and our own synthesizer.
+- Font: Russo One, SIL Open Font License, from @fontsource/russo-one.
+- Fonts of the points and shouts: Titan One, Anton and Bangers, SIL Open Font License, from @fontsource.
+- Fonts for Chinese, Japanese, Korean and Arabic: Noto Sans SC, JP, KR and Noto Kufi Arabic, SIL Open Font License, from github.com/google/fonts, cut down to the used letters with `tools/fonts.ts`.
+- Music: Neon Drive, Overclock and Redline come from our own synthesizer (`tools/synth.ts`). Cyberstrike, Neon Horizon and Neon Flow were generated with Google Lyria 4 from our own descriptions.
+- Voices of the coaches: generated with ElevenLabs v4 through OpenRouter from our own lines.
